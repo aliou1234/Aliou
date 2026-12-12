@@ -31,6 +31,6 @@ Modèle de deep learning basé sur ResNet50 et le jeu de données Fruits-360, av
 
 ## Contact
 
-- E-mail : [baaliou22ba@gmail.com](mailto:baaliou22ba@gmail.com)
-- LinkedIn : [linkedin.com/in/aliou-ba-791558360](https://www.linkedin.com/in/aliou-ba-791558360/)
-- GitHub : [github.com/aliou1234](https://github.com/aliou1234)
+- **E-mail :** [baaliou22ba@gmail.com](mailto:baaliou22ba@gmail.com)
+- **LinkedIn :** [Profil d’Aliou BA](https://www.linkedin.com/in/aliou-ba-791558360/)
+- **GitHub :** [@aliou1234](https://github.com/aliou1234)
