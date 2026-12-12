@@ -1,15 +1,15 @@
 # Aliou
 
-**Data · Intelligence artificielle · Développement backend**
+**Data · Intelligence artificielle · Développement d’applications**
 
-Bienvenue sur mon portfolio. J’explore la Data Science, le Machine Learning, les applications backend et les systèmes d’information pour construire des solutions concrètes.
+Bienvenue sur mon portfolio. J’explore la Data Science, le Machine Learning, le développement d’applications et les systèmes d’information pour construire des solutions concrètes.
 
 🌐 **[Visiter le portfolio](https://aliou1234.github.io/Aliou/)** · [GitHub](https://github.com/aliou1234) · [LinkedIn](https://www.linkedin.com/in/aliou-ba-791558360/)
 
 ## Compétences
 
 - **Programmation & Data :** Python, Pandas, NumPy, Scikit-learn, analyse et visualisation de données
-- **Backend :** Flask, FastAPI, API REST, PostgreSQL, SQLite
+- **Développement d’applications et API :** Flask, FastAPI, API REST, PostgreSQL, SQLite
 - **Décisionnel :** Power BI, Excel, modélisation de données, OLAP et MDX
 - **Prototypage :** Streamlit, Gradio, Git, Google Colab
 
