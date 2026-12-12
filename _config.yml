@@ -1,6 +1,5 @@
-title: "Aliou BA"
-logo: img/tof.png
-description: "Portfolio Data Scientist – IA, Développeur"
-show_downloads: true
+title: "Aliou"
+description: "Portfolio Data, intelligence artificielle et développement backend"
+show_downloads: false
 theme: jekyll-theme-minimal
 lang: fr

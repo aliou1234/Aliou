@@ -1,0 +1,205 @@
+---
+layout: null
+permalink: /
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio d’Aliou : projets en data, intelligence artificielle et développement backend.">
+  <meta name="theme-color" content="#101a2d">
+  <meta property="og:title" content="Aliou — Portfolio">
+  <meta property="og:description" content="Data, intelligence artificielle et développement backend.">
+  <meta property="og:image" content="https://aliou1234.github.io/Aliou/img/tof.png">
+  <link rel="canonical" href="https://aliou1234.github.io/Aliou/">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <title>{{ site.title }} — Portfolio</title>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Aliou, accueil">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Aliou</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Portfolio · Data &amp; IA</p>
+          <h1 id="hero-title">Aliou<span class="title-period">.</span></h1>
+          <p class="hero-role">Data · Intelligence artificielle · Développement backend</p>
+          <p class="hero-intro">Je conçois des solutions utiles en combinant analyse de données, automatisation et développement d’applications.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projets">Découvrir mes projets <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="mailto:baaliou22ba@gmail.com">Me contacter</a>
+          </div>
+          <ul class="hero-tags" aria-label="Domaines principaux">
+            <li>Python</li><li>Machine Learning</li><li>Backend</li><li>Data &amp; BI</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <figure class="portrait-card">
+            <img src="{{ '/img/tof.png' | relative_url }}" alt="Portrait d’Aliou" width="480" height="480">
+          </figure>
+          <div class="visual-note">
+            <span class="note-kicker">Mon approche</span>
+            <strong>Comprendre. Construire. Améliorer.</strong>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#apropos"><span aria-hidden="true">↓</span> En savoir plus</a>
+    </section>
+
+    <section class="section about-section" id="apropos" aria-labelledby="about-title">
+      <div class="container narrow-section">
+        <p class="section-kicker">01 / À propos</p>
+        <h2 id="about-title">La technologie au service d’idées concrètes.</h2>
+        <p class="section-lead">Je m’intéresse à l’informatique appliquée, à la Data Science, au Machine Learning, au développement backend et aux systèmes d’information.</p>
+        <p>Mes projets vont de la réservation maritime aux applications de classification et de clustering, en passant par les chatbots RAG et l’analyse décisionnelle. J’aime transformer un besoin en une solution claire, structurée et évolutive.</p>
+        <div class="focus-strip">
+          <div><span class="focus-number">01</span><span>Analyser le besoin</span></div>
+          <div><span class="focus-number">02</span><span>Construire une solution</span></div>
+          <div><span class="focus-number">03</span><span>Partager les résultats</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="competences" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">02 / Compétences</p>
+            <h2 id="skills-title">Mes outils de travail</h2>
+          </div>
+          <p class="section-aside">Des bases pour explorer, développer et mettre en valeur les données.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="card-index">A</span>
+            <h3>Programmation &amp; Data</h3>
+            <p>Python, Pandas, NumPy, Scikit-learn, analyse et visualisation de données.</p>
+            <ul class="tag-list"><li>Classification</li><li>Régression</li><li>Clustering</li></ul>
+          </article>
+          <article class="skill-card">
+            <span class="card-index">B</span>
+            <h3>Backend &amp; bases de données</h3>
+            <p>Création d’applications et d’API, gestion des utilisateurs et persistance des données.</p>
+            <ul class="tag-list"><li>Flask</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLite</li></ul>
+          </article>
+          <article class="skill-card">
+            <span class="card-index">C</span>
+            <h3>Data &amp; décisionnel</h3>
+            <p>Modélisation et exploration des données pour rendre les résultats plus lisibles.</p>
+            <ul class="tag-list"><li>Power BI</li><li>Excel</li><li>OLAP</li><li>MDX</li></ul>
+          </article>
+          <article class="skill-card">
+            <span class="card-index">D</span>
+            <h3>Outils &amp; prototypage</h3>
+            <p>Versionnement, notebooks et interfaces interactives pour tester des idées.</p>
+            <ul class="tag-list"><li>Git</li><li>Streamlit</li><li>Gradio</li><li>Google Colab</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projets" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">03 / Projets</p>
+            <h2 id="projects-title">Du concret, du code, des résultats.</h2>
+          </div>
+          <p class="section-aside">Une sélection de réalisations en data, IA, backend et décisionnel.</p>
+        </div>
+
+        <article class="project-feature">
+          <div class="project-visual" aria-hidden="true">
+            <div class="fruit-orbit orbit-one"></div>
+            <div class="fruit-orbit orbit-two"></div>
+            <div class="fruit-icon">✳</div>
+            <span class="visual-label">ResNet50<br>Fruits-360</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-type">Projet public · Deep Learning</p>
+            <h3>Classification d’images de fruits</h3>
+            <p>Un modèle basé sur ResNet50 reconnaît des fruits à partir d’images du jeu de données Fruits-360. Le projet associe une API Flask pour les prédictions et une interface Gradio pour tester le modèle.</p>
+            <ul class="tag-list"><li>Python</li><li>PyTorch</li><li>Flask</li><li>Gradio</li></ul>
+            <a class="text-link" href="https://github.com/aliou1234/computer-vision-examen" target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <h3 class="subsection-title">Autres sujets explorés</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="project-card-icon" aria-hidden="true">01</span>
+            <p class="project-type">Web · Backend</p>
+            <h3>Réservation maritime</h3>
+            <p>Application de gestion des réservations, des passagers, des navires et du choix des places.</p>
+            <ul class="tag-list"><li>Flask</li><li>Python</li><li>PostgreSQL</li></ul>
+          </article>
+          <article class="project-card">
+            <span class="project-card-icon" aria-hidden="true">02</span>
+            <p class="project-type">Data · Machine Learning</p>
+            <h3>Classification &amp; clustering</h3>
+            <p>Comparaison de modèles de classification, exploration de groupes et visualisation des résultats.</p>
+            <ul class="tag-list"><li>Scikit-learn</li><li>Streamlit</li></ul>
+          </article>
+          <article class="project-card">
+            <span class="project-card-icon" aria-hidden="true">03</span>
+            <p class="project-type">IA · Recherche sémantique</p>
+            <h3>Chatbot avec RAG</h3>
+            <p>Assistant qui s’appuie sur une base documentaire pour fournir des réponses contextualisées.</p>
+            <ul class="tag-list"><li>FastAPI</li><li>FAISS</li><li>Python</li></ul>
+          </article>
+          <article class="project-card">
+            <span class="project-card-icon" aria-hidden="true">04</span>
+            <p class="project-type">Business Intelligence</p>
+            <h3>BI &amp; analyse OLAP</h3>
+            <p>Modélisation multidimensionnelle et exploration de données avec des outils décisionnels.</p>
+            <ul class="tag-list"><li>Power BI</li><li>Excel</li><li>MDX</li></ul>
+          </article>
+        </div>
+        <p class="projects-note">Retrouvez aussi mes dépôts publics sur <a href="https://github.com/aliou1234" target="_blank" rel="noopener noreferrer">mon profil GitHub</a>.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div>
+          <p class="section-kicker">04 / Contact</p>
+          <h2 id="contact-title">Parlons de votre prochain projet.</h2>
+          <p>Ouvert aux échanges autour de la Data, de l’IA et du développement backend.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-light" href="mailto:baaliou22ba@gmail.com">Écrire un e-mail <span aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/aliou-ba-791558360/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="https://github.com/aliou1234" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#accueil"><span class="brand-mark" aria-hidden="true">A</span><span>Aliou</span></a>
+      <p>Portfolio · Data, IA &amp; développement backend</p>
+      <a class="back-top" href="#accueil">Retour en haut <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

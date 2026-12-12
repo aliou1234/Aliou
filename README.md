@@ -1,146 +1,36 @@
-# 👋 Salut, moi c’est **Aliou BA**
+# Aliou
 
-✨ **Bienvenue sur mon portfolio GitHub !**
-Ici, vous trouverez une sélection de mes projets en **Data**, **Intelligence Artificielle**, **Développement Backend** et **Systèmes d’information**.
-Chaque projet reflète mon parcours, mes compétences techniques et mon envie de résoudre des problèmes concrets à travers la technologie.
+**Data · Intelligence artificielle · Développement backend**
 
----
+Bienvenue sur mon portfolio. J’explore la Data Science, le Machine Learning, les applications backend et les systèmes d’information pour construire des solutions concrètes.
 
-## 🚀 À propos de moi
+🌐 **[Visiter le portfolio](https://aliou1234.github.io/Aliou/)** · [GitHub](https://github.com/aliou1234) · [LinkedIn](https://www.linkedin.com/in/aliou-ba-791558360/)
 
-Je suis passionné par l’**informatique appliquée**, avec un fort intérêt pour la **Data Science**, le **Machine Learning**, le **développement web backend** et les **systèmes d’information**.
-J’ai travaillé sur plusieurs projets académiques et pratiques allant de la **réservation maritime**, aux **applications ML déployées**, jusqu’aux **chatbots intelligents basés sur le RAG**.
+## Compétences
 
-Mon objectif est de concevoir des **solutions utiles, structurées et évolutives**, en combinant analyse de données, automatisation et développement d’applications.
+- **Programmation & Data :** Python, Pandas, NumPy, Scikit-learn, analyse et visualisation de données
+- **Backend :** Flask, FastAPI, API REST, PostgreSQL, SQLite
+- **Décisionnel :** Power BI, Excel, modélisation de données, OLAP et MDX
+- **Prototypage :** Streamlit, Gradio, Git, Google Colab
 
----
+## Projet public
 
-## 🧠 Compétences techniques
+### Classification d’images de fruits — ResNet50
 
-### 🔹 Programmation & Data
+Modèle de deep learning basé sur ResNet50 et le jeu de données Fruits-360, avec une API Flask pour les prédictions et une interface Gradio pour tester le modèle.
 
-* Python (Pandas, NumPy, Scikit-learn)
-* Machine Learning (Classification, Régression, Clustering)
-* Computer Vision (YOLO v5)
-* Analyse & visualisation de données
+**Technologies :** Python, PyTorch, Flask, Gradio  
+**[Voir le dépôt](https://github.com/aliou1234/computer-vision-examen)**
 
-### 🔹 Web & Backend
+## Autres sujets de projet
 
-* Flask / FastAPI
-* Piccolo ORM
-* PostgreSQL, SQLite
-* API REST
-* Authentification & gestion des utilisateurs
+- Réservation maritime : gestion des passagers, navires et places avec Flask et PostgreSQL
+- Classification et clustering : comparaison de modèles et visualisation des résultats
+- Chatbot RAG : recherche sémantique et réponses contextualisées avec FastAPI et FAISS
+- BI & OLAP : modélisation multidimensionnelle, MDX et visualisation décisionnelle
 
-### 🔹 Data & BI
+## Contact
 
-* OLAP, MDX
-* Power BI, Excel
-* Modélisation de données
-
-### 🔹 Outils
-
-* Git & GitHub
-* Streamlit / Gradio
-* Hugging Face Spaces
-* Google Colab
-
----
-
-## 📌 Projets principaux
-
-### ⚓ Application de réservation maritime – **Cosoma**
-
-🔗 **Repo GitHub** : [https://github.com/username/reservation-maritime](https://github.com/aliou1234/App_Reservation)
-
-**Description :**
-Application web développée avec **Flask** pour gérer les réservations de billeterie maritimes.
-
-**Fonctionnalités clés :**
-
-* Gestion des passagers (CNI / Passeport)
-* Choix des places (ponts, cabines, classes)
-* Gestion des navires et catégories
-* Base de données relationnelle
-
-**Technologies :** Flask, Python / PostgreSQL
-
----
-
-### 🤖 Application Machine Learning – Classification & Clustering
-
-🔗 **Repo GitHub** : [https://github.com/username/ml-classification-clustering](https://github.com/username/ml-classification-clustering)
-
-**Description :**
-Projet ML combinant **classification (Logistic Regression, SVM, KNN)** et **clustering** avec déploiement d’une application interactive.
-
-**Fonctionnalités :**
-
-* Prédiction médicale (dataset diabète)
-* Visualisation des clusters
-* Téléchargement des données clusterisées
-* Application déployée sur **Hugging Face**
-
-**Technologies :** Python, Scikit-learn, Streamlit / Gradio
-
----
-
-### 🧠 Chatbot intelligent RAG (FastAPI + FAISS)
-
-🔗 **Repo GitHub** : [https://github.com/username/chatbot-rag](https://github.com/username/chatbot-rag)
-
-**Description :**
-Chatbot intelligent utilisant l’approche **Retrieval-Augmented Generation (RAG)** pour répondre à des questions à partir de données structurées (JSON).
-
-**Fonctionnalités :**
-
-* Recherche sémantique avec FAISS
-* API REST avec FastAPI
-* Réponses contextuelles précises
-
-**Technologies :** FastAPI, FAISS, Python, NLP
-
----
-
-### 📊 BI & OLAP – Analyse décisionnelle
-
-🔗 **Repo GitHub** : [https://github.com/username/olap-bi](https://github.com/username/olap-bi)
-
-**Description :**
-Mise en place d’un **cube OLAP** à partir de données relationnelles et analyse via **MDX**, Excel et Power BI.
-
-**Compétences mises en œuvre :**
-
-* Modélisation multidimensionnelle
-* Requêtes MDX
-* Visualisation décisionnelle
-
----
-
-### 👁️ Computer Vision – Détection de masques (YOLO v5)
-
-🔗 **Repo GitHub** : [https://github.com/username/yolo-mask-detection](https://github.com/aliou1234/computer-vision-examen)
-
-**Description :**
-Entraînement d’un modèle **YOLO v5** pour la détection de personnes portant ou non un masque.
-
-**Technologies :** Python, PyTorch, YOLO v5
-
----
-
-## 📈 Ce que je recherche
-
-* Stage ou emploi en **Data / IA / Développement Backend**
-* Projets innovants à impact réel
-* Opportunités d’apprentissage et de montée en compétences
-
----
-
-## 📫 Me contacter
-
-* 📧 Email : [baaliou22ba@gmail.com](mailto:baaliou22ba@gmail.com)
-* 💼 LinkedIn : [https://www.linkedin.com/](https://www.linkedin.com/in/aliou-ba-791558360/)
-* 💻 GitHub : [https://github.com/](https://github.com/aliou1234/)
----
-
-⭐ *N’hésitez pas à explorer mes projets et à me contacter pour toute collaboration ou opportunité.*
+- E-mail : [baaliou22ba@gmail.com](mailto:baaliou22ba@gmail.com)
+- LinkedIn : [linkedin.com/in/aliou-ba-791558360](https://www.linkedin.com/in/aliou-ba-791558360/)
+- GitHub : [github.com/aliou1234](https://github.com/aliou1234)
